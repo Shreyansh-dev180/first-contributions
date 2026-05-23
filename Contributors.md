@@ -48,6 +48,7 @@
 - Immanuel
 - Julesfress
 - [jashvin]
+  [Shreyansh Singh](https://github.com/Shreyansh-dev180)
 - [Aman](https://github.com/aman2603tiwari)
 - [**Jatin Awankar**](https://jatinawankar.dev)👽
 - [Manas Pingle (Maglex)](https://github.com/Manaspingle)🥷
